@@ -17,7 +17,7 @@ const CoachingPage: React.FC = () => {
       <PageHero
         eyebrow="1:1 Coaching"
         title="Attachment Repair Somatic Coaching"
-        subtitle="Deep, personalized somatic healing to help you rewire your nervous system, feel safe in your body, and transform your life from the inside out."
+        subtitle="Deep, personalized somatic coaching to help you rewire your nervous system, feel safe in your body, and transform your life from the inside out."
       >
         <CallToActionButton href={BOOKING_URL}>Book a free discovery call</CallToActionButton>
       </PageHero>
@@ -29,7 +29,7 @@ const CoachingPage: React.FC = () => {
             “My work is about getting into the source code, the mainframe of your psychology and nervous system.”
           </p>
           <p className="text-primary-foreground/90">
-            Traditional talk therapy often scratches the surface. Somatic coaching, as I practice it, delves deeper. We work with the body's wisdom to access and heal the root causes of distress, attachment wounds, and trauma. It's about feeling the unfelt, nurturing your inner "wise parent," and cultivating a profound sense of safety and aliveness within.
+            Many of my clients have done, or are doing, trauma work in therapy, and come to me to build the life and relationships they want now. Somatic coaching, as I practice it, works with the body's wisdom: we notice your attachment patterns as they happen and practice new ways of connecting. It's about feeling the unfelt, nurturing your inner "wise parent," and cultivating a profound sense of safety and aliveness within.
           </p>
           <p className="text-primary-foreground/90">
             Clients typically experience significant shifts within the first 3 months, though many choose to continue this transformative work longer-term, viewing me as a trusted life advisor.
@@ -59,20 +59,20 @@ const CoachingPage: React.FC = () => {
             <h3 className="font-serif text-2xl font-bold text-primary">Ongoing Somatic Attachment Repair Coaching</h3>
             <p>This is my core 1-on-1 offering. We meet regularly (weekly or 3x/month initially, tapering as you integrate) to:</p>
             <ul className="space-y-2">
-              <Bullet>Gently process and release stored trauma and emotional blockages.</Bullet>
+              <Bullet>Gently explore what your body is holding and practice new responses.</Bullet>
               <Bullet>Develop skills for nervous system regulation and resilience.</Bullet>
               <Bullet>Rewire attachment patterns towards security and connection.</Bullet>
               <Bullet>Cultivate self-compassion and a strong inner "wise parent."</Bullet>
               <Bullet>Integrate somatic awareness into your daily life.</Bullet>
             </ul>
-            <p>This journey is tailored to your unique needs and pace, creating a safe container for profound healing and growth.</p>
+            <p>This journey is tailored to your unique needs and pace, creating a safe container for deep growth and change.</p>
           </div>
           <div className="bg-white/80 organic-card soft-warm-shadow p-8 md:p-10 text-muted-foreground space-y-4 leading-relaxed">
             <h3 className="font-serif text-2xl font-bold text-primary">Day-Longs in Nature</h3>
-            <p>For a more immersive experience, I offer personalized day-long intensives set in the healing embrace of nature. These extended sessions allow for:</p>
+            <p>For a more immersive experience, I offer personalized day-long intensives set in the restorative embrace of nature. These extended sessions allow for:</p>
             <ul className="space-y-2">
               <Bullet>Deeper dives into specific themes or challenges.</Bullet>
-              <Bullet>Extended somatic practices and nature-based therapies.</Bullet>
+              <Bullet>Extended somatic practices and nature-based practices.</Bullet>
               <Bullet>Profound connection with the natural world as a co-regulator.</Bullet>
               <Bullet>Dedicated time for integration and reflection.</Bullet>
             </ul>
@@ -85,12 +85,12 @@ const CoachingPage: React.FC = () => {
       <SectionWrapper className="!pt-0">
         <div className="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto items-center">
           <div className="space-y-4 text-center md:text-left order-2 md:order-1">
-            <h2 className="font-serif text-3xl font-bold text-primary">Healing in Nature's Embrace</h2>
+            <h2 className="font-serif text-3xl font-bold text-primary">Grounding in Nature's Embrace</h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Nature is one of our most powerful co-regulators. When we ground ourselves in the natural world, our nervous systems naturally soften and find safety. This creates the perfect container for deep healing work.
+              Nature is one of our most powerful co-regulators. When we ground ourselves in the natural world, our nervous systems naturally soften and find safety. This creates the perfect container for deep somatic work.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              My day-long intensives harness this healing power, combining somatic practices with the restorative energy of forests, mountains, and open spaces.
+              My day-long intensives harness this restorative power, combining somatic practices with the restorative energy of forests, mountains, and open spaces.
             </p>
           </div>
           <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Forest path with sunlight streaming through trees" className="w-full h-80 md:h-96 object-cover organic-photo-soft soft-warm-shadow order-1 md:order-2" />
@@ -102,7 +102,7 @@ const CoachingPage: React.FC = () => {
         <div className="max-w-3xl mx-auto bg-[#FBF7F0]/85 watercolor-blur organic-card soft-warm-shadow p-8 md:p-12 text-center text-lg text-muted-foreground leading-relaxed space-y-4">
           <h2 className="section-title font-serif text-3xl md:text-4xl font-bold text-primary mb-8">What to Expect in a Session</h2>
           <p>Our sessions are a collaborative exploration. We start by checking in with your present experience – sensations, emotions, thoughts.</p>
-          <p>Guided by your nervous system's cues, we may incorporate gentle movement, breathwork, focused awareness, or therapeutic dialogue to help you connect with and process what arises in a safe and supported way.</p>
+          <p>Guided by your nervous system's cues, we may incorporate gentle movement, breathwork, focused awareness, or reflective dialogue to help you connect with and explore what arises in a safe and supported way.</p>
           <p>The emphasis is always on your felt sense and building resources for self-regulation and inner safety. There's no pressure, only curiosity and compassion.</p>
         </div>
       </SectionWrapper>

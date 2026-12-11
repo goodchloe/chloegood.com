@@ -25,13 +25,13 @@ const ModalitiesPage: React.FC = () => (
   <>
   <PageHero
     eyebrow="Modalities"
-    title="Healing attachment from the body up"
+    title="Building secure attachment from the body up"
     subtitle="Stick work, Hakomi and Internal Family Systems"
   />
   <SectionWrapper>
     <div className="text-center max-w-3xl mx-auto">
       <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-        Attachment wounds are stored in the body, in the way we brace, reach, pull away or hold our breath around
+        Attachment patterns live in the body, in the way we brace, reach, pull away or hold our breath around
         other people. So that's where we work. I weave together three approaches: the Adult Attachment Repair
         Model, Hakomi and Internal Family Systems.
       </p>
@@ -81,7 +81,7 @@ const ModalitiesPage: React.FC = () => (
       <div className="bg-primary text-primary-foreground organic-card soft-warm-shadow p-8 md:p-10 flex flex-col justify-center">
         <h3 className="font-serif text-2xl md:text-3xl font-bold">Bottom-up, not top-down</h3>
         <p className="mt-4 text-lg leading-relaxed text-primary-foreground/90">
-          Most talk therapy works top-down: we understand our patterns and hope the body catches up. Stick work
+          Many approaches work top-down: we understand our patterns and hope the body catches up. Stick work
           goes the other way. We start with sensation, the tightening, the reaching, the urge to let go, and let
           insight rise from there. Your nervous system learns what secure connection feels like by experiencing it,
           not by being told about it.
@@ -107,7 +107,7 @@ const ModalitiesPage: React.FC = () => (
       <div className="bg-[#FBF7F0]/85 watercolor-blur organic-card soft-warm-shadow p-8 md:p-10">
         <h3 className="font-serif text-2xl font-bold text-primary mb-3">Hakomi</h3>
         <p className="text-lg text-muted-foreground leading-relaxed">
-          A mindfulness-based somatic therapy. We slow right down and study your present-moment experience with
+          A mindfulness-based somatic approach. We slow right down and study your present-moment experience with
           curiosity and loving presence. Small gestures, postures and sensations reveal the core beliefs about
           safety and love that quietly shape how you relate, and in that gentle attention they can soften.
         </p>

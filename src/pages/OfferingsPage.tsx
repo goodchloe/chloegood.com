@@ -10,7 +10,7 @@ const OfferingsPage: React.FC = () => {
     <>
       <PageHero
         eyebrow="Offerings"
-        title="Reclaim Your Aliveness: Healing Attachment, Embodying Safety"
+        title="Reclaim Your Aliveness: Secure Attachment, Embodied Safety"
         subtitle="You can live a full, embodied life."
       >
         <CallToActionButton href={BOOKING_URL}>Book a discovery call</CallToActionButton>
@@ -35,7 +35,7 @@ const OfferingsPage: React.FC = () => {
           <div className="space-y-4 text-center md:text-left">
             <h2 className="font-serif text-3xl font-bold text-primary">Embracing Your Inner Light</h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Through somatic practices and embodied healing, we reconnect you with your natural radiance and wisdom. This work isn't just about healing wounds—it's about reclaiming the brilliant essence that is uniquely yours.
+              Through somatic and embodied practices, we reconnect you with your natural radiance and wisdom. This work isn't about fixing what's wrong—it's about reclaiming the brilliant essence that is uniquely yours.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
               When we feel safe in our bodies, we naturally open to deeper connection, clearer purpose, and authentic aliveness.
@@ -53,8 +53,8 @@ const OfferingsPage: React.FC = () => {
               'Struggles in relationships, feeling misunderstood or disconnected?',
               'A sense of not feeling safe in your own body or with others?',
               'Feeling disconnected from your emotions or physical sensations?',
-              "A cycle of anxiety, depression, or overwhelm that therapy hasn't fully resolved?",
-              "Tired of traditional talk therapy that doesn't seem to create lasting change?",
+              "Feeling stuck in the same patterns of overwhelm, even after a lot of inner work?",
+              "Wanting to feel change in your body, not just understand it?",
             ].map((item) => (
               <li key={item} className="flex items-start gap-3 p-5 bg-white/80 rounded-3xl soft-warm-shadow">
                 <CheckCircle className="h-6 w-6 text-accent shrink-0 mt-0.5" />
@@ -62,7 +62,7 @@ const OfferingsPage: React.FC = () => {
               </li>
             ))}
           </ul>
-          <p className="mt-10 font-serif italic text-xl md:text-2xl text-accent">If any of this resonates, you're in the right place. Healing is possible.</p>
+          <p className="mt-10 font-serif italic text-xl md:text-2xl text-accent">If any of this resonates, you're in the right place. Change is possible.</p>
         </div>
       </SectionWrapper>
 
@@ -72,7 +72,7 @@ const OfferingsPage: React.FC = () => {
           <div className="order-2 md:order-1 space-y-4 text-center md:text-left">
             <h2 className="font-serif text-3xl font-bold text-primary">Deep Connection & Support</h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Healing happens in relationship. Whether through our group programs or 1-on-1 work, you'll experience the power of being truly seen, held, and supported as you navigate your transformation.
+              Change happens in relationship. Whether through our group programs or 1-on-1 work, you'll experience the power of being truly seen, held, and supported as you navigate your transformation.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Our community creates a safe container where vulnerability becomes strength and authentic connection flourishes.
@@ -91,14 +91,14 @@ const OfferingsPage: React.FC = () => {
             <h3 className="font-serif text-3xl font-bold text-primary">Attachment Alchemy</h3>
             <p className="text-muted-foreground mt-1 mb-4">Attachment Alchemy Relational Practitioner Training</p>
             <p className="text-muted-foreground mb-5 text-lg leading-relaxed">
-              Attachment Alchemy is a transformative group program designed to help you heal attachment wounds, cultivate deep self-awareness, and build a thriving, securely attached community. Experience profound shifts in how you relate to yourself and others.
+              Attachment Alchemy is a transformative group program designed to help you shift your attachment patterns, cultivate deep self-awareness, and build a thriving, securely attached community. Experience profound shifts in how you relate to yourself and others.
             </p>
             <ul className="space-y-2 text-muted-foreground mb-8 flex-grow">
               {[
                 'Feel safe and at home in your body.',
                 'Build nourishing, authentic connections.',
                 "Develop resilience to navigate life's challenges.",
-                'Deepen the intimacy and connection in your romantic relationship by healing insecure attachment patterns.',
+                'Deepen the intimacy and connection in your romantic relationship by shifting insecure attachment patterns.',
               ].map((item) => (
                 <li key={item} className="flex items-start gap-2"><CheckCircle className="h-5 w-5 text-primary shrink-0 mt-0.5" /> {item}</li>
               ))}

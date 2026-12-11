@@ -29,12 +29,12 @@ const EventsPage: React.FC = () => {
                     Attachment Alchemy Relational Practitioner Training
                   </CardTitle>
                   <CardDescription className="font-serif italic text-lg md:text-xl" style={{ color: '#B5643D' }}>
-                    Deepen your capacity to heal, connect, and guide others.
+                    Deepen your capacity to connect, be present, and guide others.
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4 text-center">
                   <p className="text-muted-foreground text-lg">
-                    A five-month transformational journey combining somatic healing, attachment repair, nervous system regulation, and community support.
+                    A five-month transformational journey combining somatic practice, attachment repair, nervous system regulation, and community support.
                     <br />
                     January 20 - June 9, 2027.
                   </p>

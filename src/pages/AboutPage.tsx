@@ -5,11 +5,11 @@ import PageHero from '@/components/PageHero';
 import { BOOKING_URL } from '@/lib/links';
 
 const principles: [string, string][] = [
-  ['Safety First', 'Creating a profoundly safe space is paramount for healing to occur.'],
+  ['Safety First', 'Creating a profoundly safe space is paramount for real change to happen.'],
   ['Embodiment', 'True change happens when we connect with the wisdom of our bodies, not just our minds.'],
   ['Secure Attachment', 'Helping you develop the felt sense of secure attachment within yourself and in your relationships.'],
   ['Aliveness', 'Guiding you to reclaim your vitality, joy, and full expression of self.'],
-  ['Community', 'Recognizing the healing power of genuine, supportive connection.'],
+  ['Community', 'Recognizing the power of genuine, supportive connection.'],
   ['Anti-Pathologizing Stance', 'Moving away from labels and focusing on your inherent strengths and resources.'],
   ['Somatic Experience', 'Prioritizing felt experience and nervous system regulation over intellectual understanding alone.'],
 ];
@@ -20,7 +20,7 @@ const AboutPage: React.FC = () => {
       <PageHero
         eyebrow="About Chloe"
         title="I understand because I've walked a similar path."
-        subtitle="My journey to healing can inform yours."
+        subtitle="My own journey can inform yours."
       />
 
       {/* My story */}
@@ -54,7 +54,7 @@ const AboutPage: React.FC = () => {
           <h2 className="section-title font-serif text-3xl md:text-4xl font-bold text-primary text-center mb-10">My Philosophy & Approach</h2>
           <div className="md:flex md:gap-10 items-start text-lg text-muted-foreground leading-relaxed">
             <div className="md:w-2/3 mb-8 md:mb-0">
-              <p className="mb-6">My work is rooted in the belief that everyone has an innate capacity for healing and wholeness. I focus on:</p>
+              <p className="mb-6">My work is rooted in the belief that everyone has an innate capacity for growth and wholeness. I focus on:</p>
               <ul className="space-y-4">
                 {principles.map(([name, text]) => (
                   <li key={name} className="flex gap-3">

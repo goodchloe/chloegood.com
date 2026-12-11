@@ -27,6 +27,9 @@ const Footer: React.FC = () => {
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Book a free discovery call</a>
           </div>
         </div>
+        <p className="text-xs leading-relaxed text-primary-foreground/70 max-w-3xl mx-auto text-center mt-10">
+          Coaching is not therapy or mental health treatment. I don't diagnose or treat any medical or psychological condition, and coaching isn't a substitute for care from a licensed professional. If you're in crisis, call or text 988 (US).
+        </p>
         <div className="border-t border-primary-foreground/20 mt-10 pt-6 flex flex-col sm:flex-row gap-3 justify-between items-center text-xs">
           <p>&copy; {currentYear} Chloe Good Coaching. All rights reserved.</p>
           <div className="space-x-4">

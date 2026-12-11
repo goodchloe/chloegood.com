@@ -30,7 +30,7 @@ const HomePage: React.FC = () => {
                 You can feel safe in your body and alive in your relationships.
               </p>
               <p className="text-lg text-muted-foreground mt-6 leading-relaxed max-w-xl mx-auto md:mx-0">
-                I'm Chloe Good. I help people heal attachment wounds from the body up, so they can
+                I'm Chloe Good. I help people shift their attachment patterns from the body up, so they can
                 feel at home in themselves and connect deeply with the people they love.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
@@ -75,7 +75,7 @@ const HomePage: React.FC = () => {
               <h3 className="font-serif text-2xl font-bold text-primary mb-3">Attachment Alchemy</h3>
               <p className="text-muted-foreground leading-relaxed flex-grow">
                 A five-month relational practitioner training with Spencer Jacobson, combining somatic
-                healing, attachment repair and a skilled, loving community.
+                practice, attachment repair and a skilled, loving community.
               </p>
               <a href={ATTACHMENT_ALCHEMY_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 mt-6 font-semibold text-accent hover:text-primary transition-colors">
                 Visit attachmentalchemy.org <ArrowUpRight className="h-4 w-4" aria-hidden />
