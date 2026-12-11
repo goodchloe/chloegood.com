@@ -5,33 +5,34 @@
 
 @layer base {
   :root {
-    --background: 0 0% 98%; /* Very Light Gray - Kept */
-    --foreground: 0 0% 10%; /* Almost Black */
+    /* Warm, earthy palette shared by every page */
+    --background: 38 50% 96%; /* Cream */
+    --foreground: 25 25% 16%; /* Deep warm brown, for body text */
 
-    --card: 0 0% 100%; /* White - Kept */
-    --card-foreground: 0 0% 10%; /* Almost Black */
+    --card: 0 0% 100%;
+    --card-foreground: 25 25% 16%;
 
-    --popover: 0 0% 100%; /* White - Kept */
-    --popover-foreground: 0 0% 10%; /* Almost Black */
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 25% 16%;
 
-    --primary: 0 0% 13%; /* Very Dark Gray / Near Black */
-    --primary-foreground: 0 0% 95%; /* Very Light Gray / Off-White */
+    --primary: 94 23% 24%; /* Deep green #3A4A2E: headings, links */
+    --primary-foreground: 38 50% 97%;
 
-    --secondary: 0 0% 92%; /* Light Gray */
-    --secondary-foreground: 0 0% 20%; /* Dark Gray */
+    --secondary: 36 40% 90%; /* Soft sand */
+    --secondary-foreground: 25 25% 20%;
 
-    --muted: 0 0% 94%; /* Light Gray - Kept */
-    --muted-foreground: 0 0% 40%; /* Mid Gray */
+    --muted: 36 35% 92%;
+    --muted-foreground: 25 18% 32%; /* Warm grey-brown, readable on the watercolor */
 
-    --accent: 200 60% 55%; /* Subtle Sky Blue - Kept */
-    --accent-foreground: 0 0% 100%; /* White - Kept */
+    --accent: 20 50% 47%; /* Terracotta #B5643D: buttons, flourishes */
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84.2% 60.2%; /* Red - Kept */
-    --destructive-foreground: 0 0% 100%; /* White - Kept */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 0 0% 88%; /* Light Gray Border - Kept */
-    --input: 0 0% 96%; /* Light Gray Input Background - Kept */
-    --ring: 0 0% 30%; /* Darker Gray for ring */
+    --border: 34 30% 85%;
+    --input: 38 40% 97%;
+    --ring: 20 50% 47%;
 
     --radius: 1rem; /* Softer, rounder corners site-wide */
   }

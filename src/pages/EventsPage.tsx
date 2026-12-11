@@ -2,39 +2,32 @@ import React from 'react';
 import SectionWrapper from '@/components/SectionWrapper';
 import CallToActionButton from '@/components/CallToActionButton';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+import PageHero from "@/components/PageHero";
+import { BOOKING_URL, ATTACHMENT_ALCHEMY_URL } from "@/lib/links";
 
 const EventsPage: React.FC = () => {
   return (
     <>
-      {/* Hero Section */}
-      <SectionWrapper className="!py-0">
-        <div className="relative min-h-[35vh] md:min-h-[40vh] flex items-center justify-center text-center organic-card overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-[#F5F0E6]/90 via-[#E8DCC8]/80 to-[#D4C4A8]/70" />
-          <div className="relative z-10 p-6 max-w-4xl mx-auto">
-            <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl font-bold mb-4 leading-tight animate-fade-in" style={{ color: '#3A4A2E' }}>
-              Attachment Alchemy Events & Programs
-            </h1>
-            <p className="font-serif text-xl md:text-2xl mb-6" style={{ color: '#B5643D' }}>
-              In-person immersions, group journeys, and workshops for embodied secure attachment
-            </p>
-          </div>
-        </div>
-      </SectionWrapper>
+      <PageHero
+        eyebrow="Events & Programs"
+        title="Attachment Alchemy Events & Programs"
+        subtitle="In-person immersions, group journeys, and workshops for embodied secure attachment"
+      />
 
       {/* The Training (5-month program) */}
       <SectionWrapper className="bg-transparent">
         <div className="max-w-4xl mx-auto">
-          <Card className="bg-white/80 border-none shadow-lg overflow-hidden">
+          <Card className="bg-white/80 border-none shadow-lg overflow-hidden organic-card">
             <div className="md:flex">
               <div className="md:w-full">
                 <CardHeader className="text-center">
-                  <CardTitle className="font-serif text-2xl md:text-3xl" style={{ color: '#3A4A2E' }}>
-                    Attachment Alchemy
-                  </CardTitle>
-                  <p className="font-sans text-sm md:text-base font-semibold uppercase tracking-[0.15em]" style={{ color: '#3A4A2E' }}>
-                    Attachment Alchemy Relational Practitioner Training
+                  <p className="font-sans text-xs md:text-sm font-semibold uppercase tracking-[0.2em] text-accent">
+                    Five-month training
                   </p>
+                  <CardTitle className="font-serif text-2xl md:text-3xl" style={{ color: '#3A4A2E' }}>
+                    Attachment Alchemy Relational Practitioner Training
+                  </CardTitle>
                   <CardDescription className="font-serif italic text-lg md:text-xl" style={{ color: '#B5643D' }}>
                     Deepen your capacity to heal, connect, and guide others.
                   </CardDescription>
@@ -47,11 +40,9 @@ const EventsPage: React.FC = () => {
                   </p>
                   <div className="pt-4">
                     <CallToActionButton
-                      to="/"
-                      className="text-white hover:opacity-90"
-                      style={{ backgroundColor: '#B5643D' }}
+                      href={ATTACHMENT_ALCHEMY_URL}
                     >
-                      Learn More About Attachment Alchemy <ArrowRight className="ml-2 h-4 w-4 inline" />
+                      Learn more at attachmentalchemy.org <ArrowUpRight className="ml-1 h-4 w-4 inline" />
                     </CallToActionButton>
                   </div>
                 </CardContent>
@@ -73,14 +64,14 @@ const EventsPage: React.FC = () => {
 
           <div className="max-w-3xl mx-auto mb-10 organic-photo-soft overflow-hidden soft-warm-shadow">
             <img
-              src="/images/immersion-group-photo.jpg"
+              src="/images/community-circle.jpg"
               alt="Participants gathered in a circle during an Attachment Alchemy workshop"
-              className="w-full h-auto object-cover"
+              className="w-full h-72 md:h-96 object-cover"
             />
           </div>
 
           <div className="space-y-8">
-            <Card className="bg-white/80 border-none shadow-lg overflow-hidden">
+            <Card className="bg-white/80 border-none shadow-lg overflow-hidden organic-card">
               <div className="md:flex">
                 <div className="md:w-full">
                   <CardHeader className="text-center">
@@ -96,8 +87,6 @@ const EventsPage: React.FC = () => {
                     <div className="pt-4">
                       <CallToActionButton
                         href="https://buytickets.at/attachmentalchemy1/2309408"
-                        className="text-white hover:opacity-90"
-                        style={{ backgroundColor: '#B5643D' }}
                       >
                         Register for Berkeley Immersion
                       </CallToActionButton>
@@ -107,7 +96,7 @@ const EventsPage: React.FC = () => {
               </div>
             </Card>
 
-            <Card className="bg-white/80 border-none shadow-lg overflow-hidden">
+            <Card className="bg-white/80 border-none shadow-lg overflow-hidden organic-card">
               <CardHeader className="text-center">
                 <CardTitle className="font-serif text-2xl md:text-3xl" style={{ color: '#3A4A2E' }}>
                   For Therapists — Sunday, December 13th, 2026
@@ -123,8 +112,6 @@ const EventsPage: React.FC = () => {
                 <div className="pt-4">
                   <CallToActionButton
                     href="https://attachmentalchemy.org/ce-for-therapists"
-                    className="text-white hover:opacity-90"
-                    style={{ backgroundColor: '#B5643D' }}
                   >
                     Learn More About the CE Course <ArrowRight className="ml-2 h-4 w-4 inline" />
                   </CallToActionButton>
@@ -142,7 +129,7 @@ const EventsPage: React.FC = () => {
             Past Events
           </h2>
           <div className="space-y-6">
-            <Card className="bg-white/60 border-none shadow-md">
+            <Card className="bg-white/60 border-none shadow-md rounded-3xl">
               <CardHeader className="text-center">
                 <CardTitle className="font-serif text-xl md:text-2xl" style={{ color: '#3A4A2E' }}>
                   Berkeley, CA — Saturday, September 26th, 2026
@@ -152,7 +139,7 @@ const EventsPage: React.FC = () => {
                 </CardDescription>
               </CardHeader>
             </Card>
-            <Card className="bg-white/60 border-none shadow-md">
+            <Card className="bg-white/60 border-none shadow-md rounded-3xl">
               <CardHeader className="text-center">
                 <CardTitle className="font-serif text-xl md:text-2xl" style={{ color: '#3A4A2E' }}>
                   Boulder, CO — Sunday, October 18th, 2026
@@ -176,9 +163,7 @@ const EventsPage: React.FC = () => {
             Book a complimentary Clarity Call to explore which program fits your journey.
           </p>
           <CallToActionButton
-            href="https://goodcoaching.as.me/?appointmentType=80123371"
-            className="text-white hover:opacity-90"
-            style={{ backgroundColor: '#B5643D' }}
+            href={BOOKING_URL}
           >
             Book a Clarity Call
           </CallToActionButton>

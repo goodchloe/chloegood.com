@@ -33,15 +33,24 @@ static files.
 
 | Page | URL | File |
 |---|---|---|
-| Attachment Alchemy (homepage) | `/` | `src/pages/AttachmentAlchemyPage.tsx`, built from the sections in `src/components/home/` |
+| Home | `/` | `src/pages/HomePage.tsx` |
 | Events & Programs | `/events` | `src/pages/EventsPage.tsx` |
 | About Chloe | `/about` | `src/pages/AboutPage.tsx` |
+| Modalities (stick work, Hakomi, IFS) | `/modalities` | `src/pages/ModalitiesPage.tsx` |
 | Offerings | `/offerings` | `src/pages/OfferingsPage.tsx` |
 | Coaching | `/coaching` | `src/pages/CoachingPage.tsx` |
 | Contact | `/contact` | `src/pages/ContactPage.tsx` |
 
 - Routes (URL → page) are in `src/App.tsx`. New pages go there, above the `*` catch-all.
 - Navigation menu items: `navItems` in `src/components/Header.tsx`.
+- The booking link, the attachmentalchemy.org link and the email address live in
+  `src/lib/links.ts`; change them there and every button updates.
+- Every page opens with `src/components/PageHero.tsx` (cream card, green title,
+  terracotta subtitle). Buttons use `src/components/CallToActionButton.tsx`
+  (terracotta pill; `variant="outline"` for a quieter green outline).
+- The Attachment Alchemy page and its sections (`src/pages/AttachmentAlchemyPage.tsx`,
+  `src/components/home/`) are no longer shown here; the program lives on
+  attachmentalchemy.org.
 - Footer: `src/components/Footer.tsx`.
 - Every page is wrapped in `src/components/Layout.tsx` (header, footer, watercolor background).
 - Email signup popup (Beehiiv): `src/components/EmailPopup.tsx`.

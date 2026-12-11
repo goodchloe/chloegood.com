@@ -1,147 +1,122 @@
-
 import React from 'react';
 import SectionWrapper from '@/components/SectionWrapper';
 import CallToActionButton from '@/components/CallToActionButton';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import PageHero from '@/components/PageHero';
+import { BOOKING_URL } from '@/lib/links';
+
+const Bullet: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+  <li className="flex gap-3">
+    <span className="mt-2.5 h-2 w-2 rounded-full bg-accent shrink-0" aria-hidden />
+    <span>{children}</span>
+  </li>
+);
 
 const CoachingPage: React.FC = () => {
   return (
     <>
-      {/* Hero Section with healing photo */}
-      <section className="py-0">
-        <div className="relative min-h-[70vh] md:min-h-[80vh] flex items-center justify-center text-center overflow-hidden">
-          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Healing hands and nature" className="absolute inset-0 w-full h-full object-cover filter brightness-50" />
-          <div className="relative z-10 p-8 max-w-4xl mx-auto text-white">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">Attachment Repair Somatic Coaching</h1>
-            <p className="text-xl md:text-2xl max-w-3xl mx-auto">
-              Deep, personalized somatic healing to help you rewire your nervous system, feel safe in your body, and transform your life from the inside out.
-            </p>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="1:1 Coaching"
+        title="Attachment Repair Somatic Coaching"
+        subtitle="Deep, personalized somatic healing to help you rewire your nervous system, feel safe in your body, and transform your life from the inside out."
+      >
+        <CallToActionButton href={BOOKING_URL}>Book a free discovery call</CallToActionButton>
+      </PageHero>
 
-      {/* Add whitespace */}
-      <div className="py-8"></div>
-
-      {/* Introduction - Color Block Section */}
-      <section className="py-12 md:py-16 lg:py-20" style={{ backgroundColor: '#8FB5A3' }}>
-        <div className="w-full px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-lg text-white space-y-6 text-center">
-            <p className="text-2xl font-semibold">"My work is about getting into the source code, the mainframe of your psychology and nervous system."</p>
-            <p>
-              Traditional talk therapy often scratches the surface. Somatic coaching, as I practice it, delves deeper. We work with the body's wisdom to access and heal the root causes of distress, attachment wounds, and trauma. It's about feeling the unfelt, nurturing your inner "wise parent," and cultivating a profound sense of safety and aliveness within.
-            </p>
-            <p>
-              Clients typically experience significant shifts within the first 3 months, though many choose to continue this transformative work longer-term, viewing me as a trusted life advisor.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Transformation Image Section */}
+      {/* Introduction */}
       <SectionWrapper>
-        <div className="text-center max-w-4xl mx-auto">
-          <img src="/images/coaching-crystal-ball.png" alt="Woman holding a crystal ball in golden light" className="w-full max-w-2xl mx-auto h-96 object-cover organic-card soft-warm-shadow mb-8" />
-          <h3 className="text-2xl font-semibold text-primary mb-4">Clarity Through Embodied Presence</h3>
-          <p className="text-lg text-muted-foreground">
-            When we cultivate safety in our nervous system and presence in our body, clarity naturally emerges. 
-            This work helps you access your inner wisdom and make decisions from a place of deep knowing rather than fear or reactivity.
+        <div className="max-w-3xl mx-auto bg-primary text-primary-foreground organic-card soft-warm-shadow px-8 py-12 md:px-14 md:py-14 text-center space-y-6 text-lg leading-relaxed">
+          <p className="font-serif italic text-2xl md:text-3xl leading-snug">
+            “My work is about getting into the source code, the mainframe of your psychology and nervous system.”
+          </p>
+          <p className="text-primary-foreground/90">
+            Traditional talk therapy often scratches the surface. Somatic coaching, as I practice it, delves deeper. We work with the body's wisdom to access and heal the root causes of distress, attachment wounds, and trauma. It's about feeling the unfelt, nurturing your inner "wise parent," and cultivating a profound sense of safety and aliveness within.
+          </p>
+          <p className="text-primary-foreground/90">
+            Clients typically experience significant shifts within the first 3 months, though many choose to continue this transformative work longer-term, viewing me as a trusted life advisor.
           </p>
         </div>
       </SectionWrapper>
 
-      {/* My 1-on-1 Offerings - Color Block Section */}
-      <section className="py-12 md:py-16 lg:py-20" style={{ backgroundColor: '#D4B5A0' }}>
-        <div className="w-full px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl md:text-4xl font-semibold text-center mb-10 text-white">My 1-on-1 Offerings</h2>
-          <div className="grid md:grid-cols-1 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            <Card className="h-full bg-white/90">
-              <CardHeader>
-                <CardTitle className="text-2xl text-primary">Ongoing Somatic Attachment Repair Coaching</CardTitle>
-              </CardHeader>
-              <CardContent className="text-muted-foreground space-y-3">
-                <p>This is my core 1-on-1 offering. We meet regularly (weekly or 3x/month initially, tapering as you integrate) to:
-                </p>
-                <ul className="list-disc list-inside space-y-1 pl-4">
-                  <li>Gently process and release stored trauma and emotional blockages.</li>
-                  <li>Develop skills for nervous system regulation and resilience.</li>
-                  <li>Rewire attachment patterns towards security and connection.</li>
-                  <li>Cultivate self-compassion and a strong inner "wise parent."</li>
-                  <li>Integrate somatic awareness into your daily life.</li>
-                </ul>
-                <p>This journey is tailored to your unique needs and pace, creating a safe container for profound healing and growth.</p>
-              </CardContent>
-            </Card>
-            <Card className="h-full bg-white/90">
-              <CardHeader>
-                <CardTitle className="text-2xl text-primary">Day-Longs in Nature</CardTitle>
-              </CardHeader>
-              <CardContent className="text-muted-foreground space-y-3">
-                <p>For a more immersive experience, I offer personalized day-long intensives set in the healing embrace of nature.</p>
-                <p>These extended sessions allow for:
-                </p>
-                <ul className="list-disc list-inside space-y-1 pl-4">
-                  <li>Deeper dives into specific themes or challenges.</li>
-                  <li>Extended somatic practices and nature-based therapies.</li>
-                  <li>Profound connection with the natural world as a co-regulator.</li>
-                  <li>Dedicated time for integration and reflection.</li>
-                </ul>
-                <p>Day-longs are powerful catalysts for breakthroughs and deep resourcing. (Details and availability discussed during a discovery call).</p>
-              </CardContent>
-            </Card>
+      {/* Clarity */}
+      <SectionWrapper className="!pt-0">
+        <div className="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto items-center">
+          <img src="/images/coaching-crystal-ball.jpg" alt="Woman holding a crystal ball in golden light" className="w-full h-80 md:h-96 object-cover organic-photo-soft soft-warm-shadow" />
+          <div className="space-y-4 text-center md:text-left">
+            <h2 className="font-serif text-3xl font-bold text-primary">Clarity Through Embodied Presence</h2>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              When we cultivate safety in our nervous system and presence in our body, clarity naturally emerges.
+              This work helps you access your inner wisdom and make decisions from a place of deep knowing rather than fear or reactivity.
+            </p>
           </div>
         </div>
-      </section>
+      </SectionWrapper>
 
-      {/* Nature Connection Section */}
-      <SectionWrapper className="bg-secondary/30">
-        <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto items-center">
-          <div>
-            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Forest path with sunlight streaming through trees" className="w-full h-80 object-cover organic-photo-soft soft-warm-shadow" />
+      {/* Offerings */}
+      <SectionWrapper>
+        <h2 className="section-title font-serif text-3xl md:text-4xl font-bold text-primary text-center mb-12">My 1-on-1 Offerings</h2>
+        <div className="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <div className="bg-white/80 organic-card soft-warm-shadow p-8 md:p-10 text-muted-foreground space-y-4 leading-relaxed">
+            <h3 className="font-serif text-2xl font-bold text-primary">Ongoing Somatic Attachment Repair Coaching</h3>
+            <p>This is my core 1-on-1 offering. We meet regularly (weekly or 3x/month initially, tapering as you integrate) to:</p>
+            <ul className="space-y-2">
+              <Bullet>Gently process and release stored trauma and emotional blockages.</Bullet>
+              <Bullet>Develop skills for nervous system regulation and resilience.</Bullet>
+              <Bullet>Rewire attachment patterns towards security and connection.</Bullet>
+              <Bullet>Cultivate self-compassion and a strong inner "wise parent."</Bullet>
+              <Bullet>Integrate somatic awareness into your daily life.</Bullet>
+            </ul>
+            <p>This journey is tailored to your unique needs and pace, creating a safe container for profound healing and growth.</p>
           </div>
-          <div className="space-y-4">
-            <h3 className="text-2xl font-semibold text-primary">Healing in Nature's Embrace</h3>
-            <p className="text-lg text-muted-foreground">
+          <div className="bg-white/80 organic-card soft-warm-shadow p-8 md:p-10 text-muted-foreground space-y-4 leading-relaxed">
+            <h3 className="font-serif text-2xl font-bold text-primary">Day-Longs in Nature</h3>
+            <p>For a more immersive experience, I offer personalized day-long intensives set in the healing embrace of nature. These extended sessions allow for:</p>
+            <ul className="space-y-2">
+              <Bullet>Deeper dives into specific themes or challenges.</Bullet>
+              <Bullet>Extended somatic practices and nature-based therapies.</Bullet>
+              <Bullet>Profound connection with the natural world as a co-regulator.</Bullet>
+              <Bullet>Dedicated time for integration and reflection.</Bullet>
+            </ul>
+            <p>Day-longs are powerful catalysts for breakthroughs and deep resourcing. (Details and availability discussed during a discovery call.)</p>
+          </div>
+        </div>
+      </SectionWrapper>
+
+      {/* Nature */}
+      <SectionWrapper className="!pt-0">
+        <div className="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto items-center">
+          <div className="space-y-4 text-center md:text-left order-2 md:order-1">
+            <h2 className="font-serif text-3xl font-bold text-primary">Healing in Nature's Embrace</h2>
+            <p className="text-lg text-muted-foreground leading-relaxed">
               Nature is one of our most powerful co-regulators. When we ground ourselves in the natural world, our nervous systems naturally soften and find safety. This creates the perfect container for deep healing work.
             </p>
-            <p className="text-lg text-muted-foreground">
+            <p className="text-lg text-muted-foreground leading-relaxed">
               My day-long intensives harness this healing power, combining somatic practices with the restorative energy of forests, mountains, and open spaces.
             </p>
           </div>
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Forest path with sunlight streaming through trees" className="w-full h-80 md:h-96 object-cover organic-photo-soft soft-warm-shadow order-1 md:order-2" />
         </div>
       </SectionWrapper>
 
-      {/* What to Expect - Light grey */}
+      {/* What to expect */}
       <SectionWrapper>
-        <Card className="max-w-2xl mx-auto text-center shadow-lg">
-            <CardHeader>
-                <CardTitle className="text-3xl text-primary">What to Expect in a Session</CardTitle>
-            </CardHeader>
-            <CardContent className="text-muted-foreground space-y-3">
-                <p>Our sessions are a collaborative exploration. We start by checking in with your present experience – sensations, emotions, thoughts. </p>
-                <p>Guided by your nervous system's cues, we may incorporate gentle movement, breathwork, focused awareness, or therapeutic dialogue to help you connect with and process what arises in a safe and supported way. </p>
-                <p>The emphasis is always on your felt sense and building resources for self-regulation and inner safety. There's no pressure, only curiosity and compassion.</p>
-            </CardContent>
-        </Card>
+        <div className="max-w-3xl mx-auto bg-[#FBF7F0]/85 watercolor-blur organic-card soft-warm-shadow p-8 md:p-12 text-center text-lg text-muted-foreground leading-relaxed space-y-4">
+          <h2 className="section-title font-serif text-3xl md:text-4xl font-bold text-primary mb-8">What to Expect in a Session</h2>
+          <p>Our sessions are a collaborative exploration. We start by checking in with your present experience – sensations, emotions, thoughts.</p>
+          <p>Guided by your nervous system's cues, we may incorporate gentle movement, breathwork, focused awareness, or therapeutic dialogue to help you connect with and process what arises in a safe and supported way.</p>
+          <p>The emphasis is always on your felt sense and building resources for self-regulation and inner safety. There's no pressure, only curiosity and compassion.</p>
+        </div>
       </SectionWrapper>
 
-      {/* Ready to Explore - Color Block Section */}
-      <section className="py-12 md:py-16 lg:py-20" style={{ backgroundColor: '#E07A5F' }}>
-        <div className="w-full px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-semibold mb-4 text-white">Ready to Explore 1-on-1 Work?</h2>
-            <p className="text-lg text-white mb-8">
-              If you're feeling called to this deep, personalized work, I invite you to schedule a complimentary discovery call. We'll discuss your aspirations, answer your questions, and explore if we're a good fit to embark on this journey together.
-            </p>
-            <CallToActionButton
-              href="https://goodcoaching.as.me/?appointmentType=80123371"
-              className="bg-white text-primary hover:bg-gray-100"
-            >
-              Schedule Your Free Discovery Call
-            </CallToActionButton>
-          </div>
+      {/* Closing invitation */}
+      <SectionWrapper className="!pt-0">
+        <div className="text-center max-w-2xl mx-auto">
+          <h2 className="section-title font-serif text-3xl md:text-4xl font-bold text-primary">Ready to Explore 1-on-1 Work?</h2>
+          <p className="text-lg text-muted-foreground mt-8 mb-8 leading-relaxed">
+            If you're feeling called to this deep, personalized work, I invite you to schedule a complimentary discovery call. We'll discuss your aspirations, answer your questions, and explore if we're a good fit to embark on this journey together.
+          </p>
+          <CallToActionButton href={BOOKING_URL}>Schedule your free discovery call</CallToActionButton>
         </div>
-      </section>
+      </SectionWrapper>
     </>
   );
 };

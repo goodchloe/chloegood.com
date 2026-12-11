@@ -6,7 +6,8 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Layout from "./components/Layout";
 import AboutPage from "./pages/AboutPage";
-import AttachmentAlchemyPage from "./pages/AttachmentAlchemyPage";
+import ModalitiesPage from "./pages/ModalitiesPage";
+import HomePage from "./pages/HomePage";
 import OfferingsPage from "./pages/OfferingsPage";
 import EventsPage from "./pages/EventsPage";
 import CoachingPage from "./pages/CoachingPage";
@@ -26,8 +27,9 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Layout><AttachmentAlchemyPage /></Layout>} />
+          <Route path="/" element={<Layout><HomePage /></Layout>} />
           <Route path="/about" element={<Layout><AboutPage /></Layout>} />
+          <Route path="/modalities" element={<Layout><ModalitiesPage /></Layout>} />
           <Route path="/offerings" element={<Layout><OfferingsPage /></Layout>} />
           <Route path="/events" element={<Layout><EventsPage /></Layout>} />
           <Route path="/coaching" element={<Layout><CoachingPage /></Layout>} />
