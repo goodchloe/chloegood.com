@@ -33,7 +33,7 @@ const EventsPage: React.FC = () => {
                     Attachment Alchemy
                   </CardTitle>
                   <p className="font-sans text-sm md:text-base font-semibold uppercase tracking-[0.15em]" style={{ color: '#3A4A2E' }}>
-                    Somatic Attachment &amp; Relational Practitioner Training
+                    Attachment Alchemy Relational Practitioner Training
                   </p>
                   <CardDescription className="font-serif italic text-lg md:text-xl" style={{ color: '#B5643D' }}>
                     Deepen your capacity to heal, connect, and guide others.

@@ -12,7 +12,7 @@ const HeroSection: React.FC = () => {
         <div className="relative z-10 p-8 max-w-4xl mx-auto" style={{ color: '#3A4A2E' }}>
           <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl font-bold mb-2 leading-tight animate-fade-in">Attachment Alchemy</h1>
           <h2 className="font-sans text-base sm:text-lg md:text-xl font-semibold uppercase tracking-[0.15em] mb-6 leading-snug" style={{ color: '#3A4A2E' }}>
-            Somatic Attachment &amp; Relational Practitioner Training
+            Attachment Alchemy Relational Practitioner Training
           </h2>
 
           <p className="font-serif italic text-2xl md:text-3xl mb-6 leading-snug" style={{ color: '#B5643D' }}>
